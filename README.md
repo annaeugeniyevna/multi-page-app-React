@@ -11,4 +11,4 @@ A modern, responsive multi-page web application built with **React** and **Vite*
 * **Netlify** - Deployment and hosting
 
 ## Live
-[View Live Project]()
+[View Live Project](https://annaeugeniyevna-multi-page-app-react.netlify.app/)
